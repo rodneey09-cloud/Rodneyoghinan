@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodney Oghinan | Mechanical Engineering Portfolio</title>
+<meta name="claude:search" content="Personal engineering portfolio website for Rodney Oghinan, with project photo galleries, background, skills, experience, résumé and contact links. A black and white one-page design.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Inter:wght@400;600&family=IBM+Plex+Mono&display=swap">
+<!-- Photos and PDFs need no editing: see README.txt. Comments marked ADD show where to put more text. -->
+<style>
+:root{--bg:#0e0e0e;--ink:#ededeb;--muted:#a3a39f;--line:#2c2c2b;--stitch:#ffffff55;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{margin:0;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.4'%3E%3CfeDistantLight azimuth='45' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");color:var(--ink);font:1.0625rem/1.65 Inter,system-ui,sans-serif}
+a{color:var(--ink)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3,.brand,.medal{font-family:Cinzel,Georgia,serif;font-variant:small-caps;font-weight:500;line-height:1.15;margin:0;letter-spacing:.02em}
+h1{font-size:clamp(2.6rem,7vw,4.8rem)}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin:.2rem 0 2.5rem}
+h3{font-size:1.5rem}
+p{margin:.6rem 0}
+.num,.label{font:.8rem/1.6 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.18em;color:var(--muted)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.4'%3E%3CfeDistantLight azimuth='45' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:.4rem 2rem;align-items:center;padding-block:.8rem}
+nav a{text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:#fff}
+nav .brand{color:var(--ink);font-size:1.3rem;margin-right:auto}
+header{padding:2rem 0 0}
+.plate{position:relative;display:grid;grid-template-columns:1fr 15rem;gap:3rem;align-items:center;padding:4rem 3.5rem;background:#141414 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.4'%3E%3CfeDistantLight azimuth='45' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");border:1px solid var(--line);border-radius:16px}
+.plate::after,.connect::after{content:"";position:absolute;inset:10px;border:1px dashed var(--stitch);border-radius:9px;pointer-events:none}
+.intro{font-size:1.2rem;color:var(--muted);max-width:34rem}
+.medal{position:relative;aspect-ratio:4/5;display:grid;place-content:center;font-size:4.5rem;border:1px solid var(--line);border-radius:8px;background:#0b0b0b;overflow:hidden}
+.medal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:2.9rem;padding:0 1.4rem;border:1px solid #6d6d6a;border-radius:4px;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn:hover{border-color:#fff}
+.btn.solid{background:var(--ink);border-color:var(--ink);color:#0e0e0e}
+.school{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;padding-block:1.75rem;border-bottom:1px solid var(--line)}
+.school .logo img{display:block;max-height:3.25rem;max-width:13rem;background:#fff;padding:.4rem;border-radius:4px}
+.school strong{display:block}.school span{color:var(--muted)}
+section{padding-top:6rem}
+.project{padding:2.5rem 0;border-top:1px solid var(--line)}
+.gallery.tall button,.gallery.tall .empty{aspect-ratio:3/4}
+.work{display:block;width:100%;max-width:18rem;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid var(--line);margin-top:.9rem}
+@media(min-width:48.01rem){.gallery.two{grid-template-columns:repeat(2,minmax(0,1fr))}details .gallery:not(.two)>:only-child{grid-column:span 2}}
+.reel{max-width:22rem;margin-bottom:1.5rem}
+.reel iframe,.reel video{display:block;width:100%;border:1px solid var(--line);border-radius:6px}
+.reel iframe{height:40rem;background:#161616}
+.reel p{font-size:.9rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:.5rem 3rem;margin-bottom:1.5rem}
+.about p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 0}
+.tags li{border:1px solid var(--line);padding:.1rem .7rem;font-size:.82rem;border-radius:3px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.gallery button,.empty{aspect-ratio:4/3;width:100%;border-radius:6px}
+.gallery button{padding:0;border:1px solid var(--line);background:#161616;overflow:hidden;cursor:zoom-in}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.empty{display:grid;place-content:center;text-align:center;padding:.75rem;border:1px dashed #4a4a47;color:#8a8a86;font:.8rem "IBM Plex Mono",ui-monospace,monospace}
+.row{display:grid;grid-template-columns:14rem 1fr;gap:.25rem 2rem;padding:1.3rem 0;border-top:1px solid var(--line)}
+.row dt{font-weight:600}.row dd{margin:0;color:var(--muted)}
+dl{margin:0}
+.row>span{color:var(--muted);font:.85rem/1.9 "IBM Plex Mono",ui-monospace,monospace}
+.row h3{font-size:1.3rem}.row p{margin:.3rem 0 0;color:var(--muted)}
+.creed{margin:0;padding:3.5rem 0 0;text-align:center}
+.creed p{max-width:46rem;margin:0 auto;font:500 clamp(1.35rem,2.6vw,1.8rem)/1.55 Cinzel,Georgia,serif;font-variant:small-caps}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3.5rem;margin-bottom:4.5rem}
+.story h3{margin-bottom:1rem}.story p,.text p{color:var(--muted)}
+.text{max-width:42rem;margin-bottom:1.75rem}
+.sub{font-size:1.9rem;margin-bottom:.5rem}
+.all{display:block;margin:0 0 .75rem auto;background:none;border:0;border-bottom:1px solid var(--line);color:var(--muted);padding:.4rem 0;font:.8rem "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
+details{border-top:1px solid var(--line)}
+details[open]{border-top-color:#777}
+summary{display:grid;grid-template-columns:3rem 1fr 2rem;gap:1.25rem;align-items:center;padding:2rem 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary svg{width:2.25rem;height:2.25rem;fill:none;stroke:var(--muted);stroke-width:1.2}
+summary h3{font-size:1.75rem;margin:.2rem 0}
+summary .label{display:block}
+summary em{font-style:normal;color:var(--muted);font-size:.95rem}
+summary::after{content:"+";font:200 2.2rem/1 Inter,system-ui,sans-serif;color:var(--muted);text-align:right}
+details[open] summary::after{content:"\2212"}
+details .body{padding:0 0 2.5rem 4.25rem}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.docs>div{border:1px solid var(--line);background:#141414 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.4'%3E%3CfeDistantLight azimuth='45' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");border-radius:10px;padding:2rem}
+.docs p{color:var(--muted)}
+.connect{position:relative;margin-top:1.5rem;padding:2.75rem;border-radius:14px;background:#161616 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='1.4'%3E%3CfeDistantLight azimuth='45' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E");border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center}
+.connect h3{font-size:2rem}.connect p{margin:.4rem 0 0;color:var(--muted)}
+.connect .btns{margin:0}
+footer{padding:4rem 0 2.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+dialog{border:0;padding:0;background:transparent;max-width:95vw;max-height:95vh}
+dialog::backdrop{background:#000e}
+dialog img{display:block;max-width:95vw;max-height:85vh;background:#fff}
+dialog button{display:block;margin:0 0 .5rem auto;font:inherit;padding:.4rem 1rem;cursor:pointer}
+@media(max-width:48rem){
+.plate{grid-template-columns:1fr;padding:2.5rem 1.75rem}.medal{order:-1;width:9rem;font-size:2.6rem}
+.about,.docs,.row,.story{grid-template-columns:1fr}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.gallery>*{flex:0 0 85%;scroll-snap-align:start}.gallery>:only-child{flex-basis:100%}
+summary{grid-template-columns:2.25rem 1fr 1.5rem;gap:.9rem}details .body{padding-left:0}
+section{padding-top:4rem}.connect{padding:2rem}nav .brand{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="brand" href="#">Rodney Oghinan</a>
+  <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#background">Background</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header><div class="wrap">
+  <div class="plate">
+    <div>
+      <h1>Rodney Oghinan</h1>
+      <p class="intro">Mechanical engineering student seeking internships in mechanical design, product development and engineering simulation.</p>
+      <div class="btns"><a class="btn solid" href="files/portfolio.pdf" target="_blank" rel="noopener">View portfolio</a><a class="btn" href="files/resume.pdf" target="_blank" rel="noopener">View résumé</a><a class="btn" href="https://linkedin.com/in/RodneyOghinan" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div>
+    <div class="medal">RO<span data-photos="headshot" data-single></span></div>
+  </div>
+  <div class="school">
+    <div class="logo" data-photos="carleton-logo" data-ext="png" data-single data-alt="Carleton University logo" hidden></div>
+    <div><strong>Carleton University</strong><span>Bachelor of Engineering, Mechanical (Co-op). Ottawa, since September 2023. Fourth year, expected graduation 2028.</span></div>
+  </div>
+  <blockquote class="creed"><p>I believe engineering is the ability to turn imagination into reality, leadership is the ability to create opportunities for others, and discipline is what transforms potential into achievement.</p></blockquote>
+</div></header>
+
+<main>
+<section id="projects"><div class="wrap">
+  <span class="num">// 01</span>
+  <h2>Projects</h2>
+  <article class="project">
+    <div class="about"><h3>IP66 GNSS electronics enclosure (Calian)</h3><div><p>A sealed outdoor enclosure with GD&amp;T panel interfaces, baffled ventilation and cable management.</p><ul class="tags"><li>IP66</li><li>GD&amp;T</li><li>Thermal airflow</li></ul></div></div>
+    <div class="gallery" data-photos="enclosure"></div>
+  </article>
+  <article class="project">
+    <div class="about"><h3>Automated pick-and-place system (Calian)</h3><div><p>A CNC wood cutter converted with a custom end-effector and modified control logic.</p><ul class="tags"><li>Arduino</li><li>End-effector</li><li>3D printing</li></ul></div></div>
+    <div class="gallery" data-photos="pick-place"></div>
+  </article>
+  <article class="project">
+    <div class="about"><h3>Linear actuator ball-transfer mechanism</h3><div><p>I led a 4-person team building a Raspberry Pi-controlled actuator that moves 15 balls, for under $100.</p><ul class="tags"><li>Raspberry Pi</li><li>H-bridge</li><li>Team lead</li></ul></div></div>
+    <div class="gallery" data-photos="actuator"></div>
+  </article>
+  <article class="project">
+    <div class="about"><h3>Carbon-fibre pushrod (Ravens Racing Formula SAE)</h3><div><p>A 10-ply layup with a projected 80% tube mass reduction versus steel.</p><ul class="tags"><li>Carbon fibre</li><li>Formula SAE</li></ul></div></div>
+    <div class="gallery" data-photos="pushrod"></div>
+  </article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <span class="num">// 02</span>
+  <h2>Skills</h2>
+  <dl>
+    <div class="row"><dt>CAD and design</dt><dd>SolidWorks, Creo, AutoCAD, Fusion 360, GD&amp;T, technical drawings</dd></div>
+    <div class="row"><dt>Analysis</dt><dd>Ansys FEA/CFD</dd></div>
+    <div class="row"><dt>Programming</dt><dd>Python, MATLAB, C</dd></div>
+    <div class="row"><dt>Making</dt><dd>3D printing, power tools</dd></div>
+  </dl>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <span class="num">// 03</span>
+  <h2>Experience</h2>
+  <div class="row"><span>Aug 2026 – present</span><div><h3>Mechanical Engineer, Honeywell Aerospace</h3><p>QEYSSat ground support fixtures and thermal vacuum test heating. Ottawa.</p></div></div>
+  <div class="row"><span>Jan – Aug 2026</span><div><h3>Mechanical Engineer Intern, Calian GNSS</h3><p>Enclosure design, RF test fixtures and pick-and-place automation.</p></div></div>
+  <div class="row"><span>May – Aug 2025</span><div><h3>Mechanical Engineer Intern, Nylene Canada</h3><p>Degassing tank design and a boiler cost and emissions study. Arnprior.</p></div></div>
+  <div class="row"><span>Sep 2024 – present</span><div><h3>Team Member, Ravens Racing</h3><p>Composite suspension pushrod.</p></div></div>
+  <div class="row"><span>Oct 2022 – Jan 2023</span><div><h3>Apprentice Mechanic, Clarington Hyundai</h3><p>Engine disassembly and reassembly.</p></div></div>
+</div></section>
+
+<section id="background"><div class="wrap">
+  <span class="num">// 04</span>
+  <h2>Background</h2>
+  <div class="story">
+    <div><h3>My engineering journey</h3>
+      <p>I was born in Nigeria, spent part of my childhood in the United Kingdom, and now call Canada home. Growing up across three countries gave me a unique perspective on how engineering, technology, and infrastructure can fundamentally transform people’s quality of life.</p>
+      <p>My fascination with engineering also began with my favourite childhood character, Iron Man. Beyond the technology, what inspired me was the idea that creativity, knowledge, and determination could turn seemingly impossible ideas into reality.</p>
+      <p>Mechanical engineering became a natural choice for me because it bridges imagination and tangible reality. I particularly appreciate timeless design, where simplicity, functionality, and aesthetics come together to solve complex problems. I aspire to build things that are not only technically exceptional but also meaningful in their impact.</p>
+    </div>
+    <div><h3>What I’m working towards</h3>
+      <p>I am a fourth-year Mechanical Engineering student at Carleton University, expecting to graduate in 2028.</p>
+      <p>I am currently seeking mechanical engineering internship opportunities focused on mechanical design, product development, and engineering simulation.</p>
+      <p>Having gained industry experience across industrial manufacturing, GNSS technology, and space engineering, I am particularly drawn to technically challenging environments where innovation is encouraged and engineering decisions have tangible consequences.</p>
+      <p>My ambition is to become an engineer capable of taking an idea from its earliest conceptual stages through design, simulation, manufacturing, and real-world validation.</p>
+    </div>
+  </div>
+  <h3 class="sub">Outside of School and Work</h3>
+  <button type="button" class="all">Open all files +</button>
+  <details open>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></svg><span><span class="label">FILE-01</span><h3>Content creation</h3><em>What I create and share</em></span></summary>
+    <div class="body"><div class="text"><p>I create engineering content with a mission to help students become not only better engineers but also better individuals.</p><p>My content explores professional development, technical knowledge, personal growth, and the realities of navigating an engineering career. I want to bridge the gap between academic education and the practical skills, mindset, and discipline required to succeed beyond the classroom.</p><p>I believe knowledge becomes more valuable when it is shared. If my experiences can inspire another student to pursue an opportunity, develop a skill, or believe more confidently in their abilities, then my content has served its purpose.</p><p>Instagram: <a href="https://www.instagram.com/rodneyoghinan_/" target="_blank" rel="noopener">@rodneyoghinan_</a></p></div><div class="reel">
+      <iframe src="https://www.instagram.com/reel/Df5P3eVKzFE/embed/" title="Instagram reel by rodneyoghinan_" loading="lazy" allow="encrypted-media; fullscreen" allowfullscreen></iframe>
+      <p><a href="https://www.instagram.com/reel/Df5P3eVKzFE/" target="_blank" rel="noopener">Watch this reel on Instagram</a></p>
+    </div>
+    <div class="gallery" data-photos="content"></div></div>
+  </details>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 22c0-5 3-8 7-8s7 3 7 8"/></svg><span><span class="label">FILE-02</span><h3>Modeling</h3><em>Fashion and self-expression</em></span></summary>
+    <div class="body"><div class="text"><p>I love fashion, and modeling lets me be part of the creative process, from the styling and the set to the final frame. Clothing is one of my favourite forms of self-expression, a way to say something about who I am before I speak. It connects to my engineering in a quiet way: good design in either one comes from intention, detail, and the balance between how something looks and how it works.</p></div><div class="gallery tall" data-photos="modeling"></div></div>
+  </details>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20c0-4 2.5-6 6-6s6 2 6 6M15 14c4-1 7 1 7 5"/></svg><span><span class="label">FILE-03</span><h3>NSBE Carleton</h3><em>Leadership</em></span></summary>
+    <div class="body"><div class="text"><p>As a co-founder and Minister of Finance of the National Society of Black Engineers (NSBE) chapter at Carleton University, I helped establish the financial infrastructure necessary to support the organization’s growth and long-term sustainability.</p><p>One of my proudest contributions was working with Ciena to secure our first corporate sponsorship, establishing an important foundation for future industry partnerships and student opportunities.</p><p>For me, leadership is about building systems and creating opportunities that continue to benefit others long after your own involvement ends. NSBE has given me the opportunity to put that philosophy into practice while contributing to a stronger and more inclusive engineering community.</p></div><div class="gallery" data-photos="nsbe"></div></div>
+  </details>
+  <details>
+    <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20M5 7v10M8 5v14M16 5v14M19 7v10"/></svg><span><span class="label">FILE-04</span><h3>Fitness</h3><em>Discipline beyond engineering</em></span></summary>
+    <div class="body"><div class="text"><p>Athletics have always been an integral part of my life. Having played competitive sports such as soccer and rugby, I have since transitioned into endurance running, strength training, and HYROX.</p><p>Fitness is more than a physical pursuit for me. It is a continuous exercise in discipline, resilience, consistency, and personal accountability.</p><p>The same principles that drive athletic performance influence my approach to engineering: embrace difficult challenges, learn from failure, measure progress, and continuously improve.</p><p>I believe excellence is not an isolated achievement but a habit that extends across every aspect of life.</p></div><div class="gallery two" data-photos="hyrox"></div></div>
+  </details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <span class="num">// 05</span>
+  <h2>Résumé and Portfolio</h2>
+  <div class="docs">
+    <div><h3>Résumé</h3><p>Education, skills, experience and projects.</p><div class="btns"><a class="btn solid" href="files/resume.pdf" target="_blank" rel="noopener">View résumé</a><a class="btn" href="files/resume.pdf" download="Rodney Oghinan Resume.pdf">Download PDF</a></div></div>
+    <div><h3>Portfolio</h3><p>Project photos, methods and results.</p><div class="btns"><a class="btn solid" href="files/portfolio.pdf" target="_blank" rel="noopener">View portfolio</a><a class="btn" href="files/portfolio.pdf" download="Rodney Oghinan Portfolio.pdf">Download PDF</a></div></div>
+  </div>
+  <div class="connect">
+    <div><h3>Let’s connect</h3><p>Rodneyo09@hotmail.com</p></div>
+    <div class="btns"><a class="btn solid" href="mailto:Rodneyo09@hotmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/RodneyOghinan" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://www.instagram.com/rodneyoghinan_/" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+</div></section>
+</main>
+
+<footer>Rodney Oghinan. <a href="#">Back to top</a></footer>
+
+<dialog aria-label="Enlarged photo"><button type="button">Close</button><img alt=""></dialog>
+<script>
+// Loads images/<name>-1.jpg, -2.jpg ... (up to 12) and stops at the first number missing.
+const box = document.querySelector('dialog');
+box.querySelector('button').onclick = () => box.close();
+box.onclick = e => { if (e.target === box) box.close(); };
+
+function load(src, alt) {
+  return new Promise(done => {
+    const img = new Image();
+    img.alt = alt;
+    img.onload = () => done(img);
+    img.onerror = () => done(null);
+    img.src = src;
+  });
+}
+function placeholder(el, file) {
+  if (el.hasAttribute('data-single')) return;
+  const p = document.createElement('div');
+  p.className = 'empty';
+  p.textContent = 'Add ' + file;
+  el.append(p);
+}
+document.querySelectorAll('[data-photos]').forEach(async el => {
+  const name = el.dataset.photos;
+  if (el.hasAttribute('data-single')) {
+    const img = await load('images/' + name + '.' + (el.dataset.ext || 'jpg'), el.dataset.alt || 'Rodney Oghinan');
+    if (img) { el.append(img); el.hidden = false; }
+    return;
+  }
+  const title = el.closest('article, details').querySelector('h3').textContent;
+  for (let i = 1; i <= 12; i++) {
+    const img = await load('images/' + name + '-' + i + '.jpg', title + ', photo ' + i);
+    if (!img) { if (i === 1) placeholder(el, name + '-1.jpg'); break; }
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.append(img);
+    b.onclick = () => {
+      const big = box.querySelector('img');
+      big.src = img.src; big.alt = img.alt;
+      box.showModal();
+    };
+    el.append(b);
+  }
+});
+
+// If videos/reel.mp4 is uploaded, play that file in place of the Instagram player.
+const own = document.createElement('video');
+own.controls = true; own.playsInline = true; own.preload = 'metadata';
+own.onloadedmetadata = () => document.querySelector('.reel iframe').replaceWith(own);
+own.src = 'videos/reel.mp4';
+const files = [...document.querySelectorAll('details')];
+const all = document.querySelector('.all');
+const label = () => all.textContent = files.every(d => d.open) ? 'Close all files −' : 'Open all files +';
+all.onclick = () => { const open = !files.every(d => d.open); files.forEach(d => d.open = open); label(); };
+files.forEach(d => d.addEventListener('toggle', label));
+</script>
+</body>
+</html>
